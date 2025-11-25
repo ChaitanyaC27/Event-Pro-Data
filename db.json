@@ -1,0 +1,43 @@
+{
+  "bookings": [
+    {
+      "fullName": "David Malan",
+      "email": "davidmalan@gmail.com",
+      "contactNumber": "9876543210",
+      "eventType": "Wedding",
+      "decoration": "Advanced",
+      "catering": "Both",
+      "thaliType": "Royal",
+      "peopleCount": "500",
+      "music": "Soft Music",
+      "photographer": "Yes",
+      "location": "Mumbai, Maharashtra",
+      "date": "2026-07-13",
+      "time": "20:26",
+      "specialRequest": "Please decor amazing wedding.",
+      "budgetRange": "₹385,200 - ₹470,800",
+      "id": 1
+    }
+  ],
+  "contacts": [],
+  "users": [
+    {
+      "name": "David Malan",
+      "email": "davidmalan@gmail.com",
+      "password": "david@1234",
+      "id": 1
+    },
+    {
+      "name": "Axar Patel",
+      "email": "axar@gmail.com",
+      "password": "Axar@1234",
+      "id": 2
+    },
+    {
+      "name": "Chaitanya ",
+      "email": "chaitanyapotbhare40@gmail.com",
+      "password": "1234",
+      "id": 3
+    }
+  ]
+}
